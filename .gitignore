@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.log
+*.tsbuildinfo
+.DS_Store
+.trae-html-share-packages/
+
+# 工作区与构建临时文件
+.workbuddy/
+vite.config.ts.timestamp-*.mjs
+
+# 工作区与构建临时文件
+.workbuddy/
+vite.config.ts.timestamp-*.mjs
